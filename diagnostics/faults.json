@@ -1,0 +1,18 @@
+{
+  "source": "Previously recorded December review",
+  "activeFaultsAtReview": 0,
+  "history": [
+    {
+      "date": "2026-11-18",
+      "message": "DHW Boost Comfort Setpoint Not Reached"
+    },
+    {
+      "date": "2026-11-19",
+      "message": "Circulation Error"
+    },
+    {
+      "date": "2026-11-19",
+      "message": "No Circulation Error"
+    }
+  ]
+}
