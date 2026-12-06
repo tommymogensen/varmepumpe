@@ -1,0 +1,10 @@
+{
+  "model": "ELCO Aeropur RX 08 kW",
+  "source": "Previously reported system description",
+  "heating": "hydronic underfloor heating",
+  "bufferTank": true,
+  "zoneController": "SALUS",
+  "secondaryPump": "SALUS starts pump when any heating circuit requests heat; Home Assistant can stop pump",
+  "heatDemandLinkToELCO": "unknown",
+  "bufferSensors": "proposed, not confirmed installed"
+}
