@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-05",
+  "source": "Previously recorded conversation baseline, not a new live reading",
+  "notes": [
+    "17.2.1 recorded as Load Shedding Enable in December; April emulator uses 17.2.2. Mapping not verified.",
+    "17.1.0 hydraulic scheme value not reliably recorded; 17.1.6 ambiguous (2 or 0).",
+    "17.2.0 label/range differs between records.",
+    "Null means time field blank, not zero."
+  ],
+  "settings": {
+    "4.2.0": 1,
+    "4.2.1": 3,
+    "4.2.2": 1.3,
+    "4.2.3": 0,
+    "4.2.4": 10,
+    "4.2.5": 35,
+    "4.2.6": 20,
+    "17.0.0": 1,
+    "17.0.1": 0,
+    "17.0.2": null,
+    "17.0.3": null,
+    "17.0.4": 0,
+    "17.1.1": 1,
+    "17.1.2": 0,
+    "17.1.3": 0,
+    "17.1.4": 16,
+    "17.1.5": 0,
+    "17.1.7": 20,
+    "17.2.0": 1,
+    "17.2.1": 1,
+    "17.2.3": 0,
+    "17.2.4": 0,
+    "17.2.5": 0,
+    "17.2.6": 0,
+    "17.3.0": 50,
+    "17.3.1": 90,
+    "17.3.2": 10,
+    "17.3.3": 0,
+    "17.3.4": 5,
+    "17.3.7": 100,
+    "17.3.8": 100,
+    "17.3.9": 55,
+    "17.5.0": 55,
+    "17.5.1": 35,
+    "17.5.2": 1,
+    "17.5.3": 0,
+    "17.5.4": 120,
+    "17.5.5": 0,
+    "17.6.0": 0,
+    "17.6.1": 0,
+    "17.6.2": 0,
+    "17.6.3": 0,
+    "17.6.4": 0,
+    "17.6.5": 1,
+    "17.6.6": 1,
+    "17.6.7": 0,
+    "17.6.8": 0,
+    "17.6.9": 0,
+    "17.7.0": 0,
+    "17.7.1": 0,
+    "17.7.2": 0
+  },
+  "zoneStatus": {
+    "4.3.0": null,
+    "4.3.1": 23,
+    "4.3.4": 1,
+    "zone2HeatRequest": 0,
+    "zone3Used": false
+  },
+  "otherSettings": {
+    "floorDryingCycle": 0,
+    "coolingModeActivation": 0
+  },
+  "diagnostics": {
+    "outsideC": 6,
+    "flowC": 36,
+    "returnC": 36,
+    "evaporatorC": 9,
+    "suctionC": 13,
+    "dischargeC": 20,
+    "condenserOutletC": 16,
+    "flowSwitch": 1,
+    "compressorFrequency": 0,
+    "modulation": 100,
+    "activeFaults": 0
+  },
+  "statistics": {
+    "hpRunningHoursUncertain": "3.55?",
+    "hpOnCycles": 299,
+    "resistorRunningHours": [
+      241,
+      184,
+      65
+    ],
+    "resistor1OnCycles": 482,
+    "hpDefrostHours": 135,
+    "coolingRunningHours": 0,
+    "heatingRunningHours": 4702,
+    "dhwRunningHours": 406
+  },
+  "changes": [
+    {
+      "id": "4.2.2",
+      "label": "Slope",
+      "old": 1.3,
+      "new": 1.2,
+      "reason": "Reduce heating curve; observed CH target remained 35°C"
+    },
+    {
+      "id": "17.0.0",
+      "label": "CH Mode",
+      "old": 1,
+      "new": 0,
+      "reason": "Switch Standard to Green for efficiency trial"
+    }
+  ]
+}
