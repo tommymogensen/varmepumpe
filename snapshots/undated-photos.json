@@ -1,0 +1,22 @@
+{
+  "source": "User supplied historical photos, exact dates unknown; do not combine into one simultaneous reading",
+  "readings": [
+    {
+      "menu": "17.10",
+      "values": {
+        "17.10.0": 22,
+        "17.10.1": 53,
+        "17.10.2": 48,
+        "17.10.3": 25,
+        "17.10.4": 28
+      },
+      "unit": "°C"
+    },
+    {
+      "menu": "DHW Storage Temperature",
+      "parameterLikely": "17.12.4",
+      "value": 30,
+      "unit": "°C"
+    }
+  ]
+}
